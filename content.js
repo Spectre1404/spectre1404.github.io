@@ -3,7 +3,7 @@
    window.SITE = {
     "config": {
       "draft": false,
-      "updated": "October 2026",
+      "updated": "November 2026",
       "email": "shivanshamba1404@gmail.com",
       "linkedin": "https://www.linkedin.com/in/shivanshamba",
       "github": "https://github.com/Spectre1404",
@@ -21,7 +21,7 @@
         "intro": "Each entry lists what you can check: tests, data, and code.",
         "ask": [
           "Tell me about Mandate Guard",
-          "What is Agent Visa?",
+          "What is Jatayu?",
           "What research has he done?"
         ]
       },
@@ -30,8 +30,8 @@
         "intro": "Roles, teaching, and entrepreneurship since 2024, current first.",
         "ask": [
           "Where does he work now?",
-          "What has he done in entrepreneurship?",
-          "Has he taught?"
+          "What does he do at Zebra?",
+          "What has he done in entrepreneurship?"
         ]
       },
       "stack": {
@@ -72,9 +72,9 @@
         "I’m Shiv Amba. I study Data Science, with a concentration in Business Analytics, and Finance at the University of Illinois Chicago, and finish both degrees in December 2026.",
         "My work sits where analytics, AI, and finance meet. I build data pipelines and AI workflows, and I build quantitative models for business, financial, and healthcare problems.",
         "The rule I build by: the model writes language, code owns the logic, and every claim points to a source before it ships.",
-        "At mHUB, Chicago’s hardtech incubator, I build AI and data systems across its business units. On my own time I build trust infrastructure for agentic commerce: Mandate Guard and Agent Visa.",
-        "I led UIC’s chapter of the Collegiate Entrepreneurs’ Organization from 2024 to 2026, first as vice president and then as president. Membership grew 150% to 70 students across 20 majors, and partnerships with startup founders led to 5 member hires.",
-        "I’ve taught 200+ students in Chicago Tech Circle’s Data & AI course and mentored 500+ students in calculus."
+        "At mHUB, Chicago’s hardtech incubator, I build AI and data systems across its business units. At Zebra Technologies, I’m building the scoring model for a cybersecurity risk score as my UIC capstone. On my own time I build trust infrastructure for agentic commerce, Mandate Guard and Agent Visa, and Jatayu, a voice AI support agent.",
+        "I led UIC’s chapter of the Collegiate Entrepreneurs’ Organization from 2024 to 2026, first as vice president and then as president. Membership grew 600% to 70 students across 20 majors, and partnerships with startup founders led to 5 member hires.",
+        "I taught 250+ students in a Google.org-funded Data + AI course at UIC and mentored 500+ students in calculus. This fall I’m a teaching assistant for FIN 494 Financial Data and AI."
       ],
       "summary": "He studies Data Science (Business Analytics concentration) and Finance at UIC, finishing in December 2026, and builds data pipelines, AI workflows, and quantitative models.",
       "facts": [
@@ -102,7 +102,7 @@
         }
       ],
       "gpa": "3.52, Dean’s List",
-      "coursework": "Artificial Intelligence (RAG), Machine Learning, Big Data, Databases, Data Mining, Statistical Computing (R), Econometrics, Time Series, Data Science for Business, Corporate Finance, Investments, Portfolio Management"
+      "coursework": "Data Structures and Algorithms, Artificial Intelligence (RAG), Machine Learning, Big Data, Databases, Data Mining, Statistical Computing (R), Econometrics, Time Series, Data Science for Business, Corporate Finance, Investments, Portfolio Management"
     },
     "certifications": {
       "items": [
@@ -226,6 +226,10 @@
           {
             "label": "Code",
             "url": "https://github.com/Spectre1404/agent-visa"
+          },
+          {
+            "label": "Demo",
+            "url": "https://spectre1404.github.io/agent-visa/"
           }
         ],
         "summary": "Agent Visa is a protocol that proves what an AI agent is allowed to do, with browser-side ECDSA P-256 signing and hash-chained receipts.",
@@ -240,18 +244,57 @@
         "id": "b-strata",
         "title": "Strata",
         "meta": "Oct 2026. MongoDB hackathon at SF Tech Week.",
-        "body": "A trading-research agent that keeps a permanent record of every attempt in MongoDB Atlas. Tested on real market data.",
+        "body": "The MongoDB Atlas data layer for an AI trading-research agent: a Python ingest script that downloaded and checksum-verified 5,926 hourly Binance files for a point-in-time universe of 163 pairs, plus database roles that let the agent only insert records and never read held-out data.",
+        "evidence": [
+          [
+            "5,926",
+            "hourly files verified"
+          ],
+          [
+            "163",
+            "pairs"
+          ],
+          [
+            "21/21",
+            "setup checks pass"
+          ]
+        ],
         "links": [
           {
             "label": "Code",
             "url": "https://github.com/Spectre1404/Strata"
           }
         ],
-        "summary": "Strata is a trading-research agent that keeps a permanent record of every attempt in MongoDB Atlas, tested on real market data.",
+        "summary": "Strata is the MongoDB Atlas data layer for an AI trading-research agent, with checksum-verified Binance data and insert-only database roles.",
         "more": [
-          "Strata is a trading-research agent that keeps a permanent record of every attempt in MongoDB Atlas.",
-          "It was tested on real market data.",
+          "Strata is the MongoDB Atlas data layer for an AI trading-research agent.",
+          "A Python ingest script downloaded and checksum-verified 5,926 hourly Binance files for a point-in-time universe of 163 pairs.",
+          "Database roles let the agent only insert records and never read held-out data; 21/21 setup checks pass.",
           "He built it at MongoDB’s hackathon during SF Tech Week."
+        ]
+      },
+      {
+        "id": "b-jatayu",
+        "wide": true,
+        "title": "Jatayu",
+        "meta": "2026, in progress. Bolna Buildathon project.",
+        "body": "A voice AI customer-support system on the Bolna API where many agents run at once. Each answers from the company’s own knowledge corpus and, when a caller needs more help, opens a ticket, takes a callback time, and schedules a call with a human agent. Now aimed at financial refunds and disputes.",
+        "evidence": [
+          [
+            "Many",
+            "agents at once"
+          ],
+          [
+            "Callback",
+            "scheduling with a human agent"
+          ]
+        ],
+        "links": [],
+        "summary": "Jatayu is a voice AI customer-support system on the Bolna API, now aimed at financial refunds and disputes.",
+        "more": [
+          "Jatayu is a voice AI customer-support system on the Bolna API where many agents run at once.",
+          "Each agent answers from the company’s own knowledge corpus and, when a caller needs more help, opens a ticket, takes a callback time, and schedules a call with a human agent.",
+          "It started as his Bolna Buildathon project and is now aimed at financial refunds and disputes."
         ]
       },
       {
@@ -280,12 +323,18 @@
     ],
     "research": [
       {
-        "id": "r-risk",
-        "short": "Risk scoring",
-        "when": "Fall 2026, in progress",
-        "title": "Cybersecurity risk scoring",
-        "org": "UIC industry project, company under NDA",
-        "body": "A composite risk score across five security signals, in a real-time Power BI dashboard. The work centers on the data model and on tracing each score back to its inputs."
+        "id": "r-epl",
+        "short": "Premier League study",
+        "when": "Spring 2026",
+        "title": "Soccer wage efficiency and mispricing (Premier League)",
+        "org": "Machine learning in Python, team of five",
+        "body": "Trained Lasso and XGBoost models on five seasons of scraped Premier League wage and match data; player-grouped 5-fold cross-validation chose Lasso (R-squared 0.501 vs 0.388) to rank 170 players by mispricing.",
+        "links": [
+          {
+            "label": "Code",
+            "url": "https://github.com/Spectre1404/EPL-soccer-analytics"
+          }
+        ]
       },
       {
         "id": "r-ppp",
@@ -294,14 +343,6 @@
         "title": "PPP loan forgiveness threshold and small-business survival",
         "org": "Causal inference in R",
         "body": "Estimated the causal effect of a policy threshold on 880K+ records with sharp and covariate regression discontinuity, triangular-kernel regression, and a McCrary density test."
-      },
-      {
-        "id": "r-ceo",
-        "short": "CEO pay study",
-        "when": "Fall 2025",
-        "title": "CEO pay sensitivity and industry competition",
-        "org": "Econometrics in Python and SQL",
-        "body": "Built a dataset of executive pay and market data, measured competition as HHI by SIC code, and ran OLS with HAC errors. Kept an assumptions log covering methods, data lineage, and QA."
       },
       {
         "id": "r-opt",
@@ -316,6 +357,22 @@
             "url": "https://github.com/Spectre1404/portfolio_optimizer"
           }
         ]
+      },
+      {
+        "id": "r-mff",
+        "short": "Forum target list",
+        "when": "2026",
+        "title": "Manufacturing Futures Forum target account list",
+        "org": "Filtering and scoring pipeline",
+        "body": "Identified the top ~500 companies to invite to the Manufacturing Futures Forum from a 24K+ company list (mid-size and large manufacturers in Illinois or within 50 miles of Chicago), then sourced individual contacts within those companies."
+      },
+      {
+        "id": "r-ceo",
+        "short": "CEO pay study",
+        "when": "Fall 2025",
+        "title": "CEO pay sensitivity and industry competition",
+        "org": "Econometrics in Python and SQL",
+        "body": "Built a dataset of executive pay and market data, measured competition as HHI by SIC code, and ran OLS with HAC errors. Kept an assumptions log covering methods, data lineage, and QA."
       },
       {
         "id": "r-pay",
@@ -335,37 +392,52 @@
         "when": "Jun 2026 – now",
         "roles": [
           [
-            "AI Product and Data Systems Intern",
-            "Aug 2026 – now, hybrid"
-          ],
-          [
-            "AI Agent and Platform Development Intern",
-            "Jun – Aug 2026, on-site"
+            "AI Product and Data Systems Engineer",
+            "Jun 2026 – now"
           ]
         ],
         "bullets": [
-          "Built a GenAI data-enrichment pipeline (Python, Supabase, Claude API, n8n) for mHUB’s 2027 Energy Tech Accelerator. Every claim in a company profile must trace to a source field or fail validation before render, and web-sourced URLs pass two-stage verification. Research time for the accelerator team dropped about 70%; 70+ profiles filed; 64 offline tests passing.",
-          "Built a two-stage contractor–client matching pipeline over 200+ records: SQL rules decide eligibility, then a model judges fit among at most 45 qualified candidates. Built the survey-to-database write path with email-keyed, newer-wins upserts.",
-          "Ran a data-readiness audit across five business units and designed the AI knowledge-corpus strategy; presented findings and a stakeholder value matrix to leadership."
+          "Built a GenAI data-enrichment pipeline (Python, Supabase, Claude API, n8n) for mHUB’s 2027 Energy Tech Accelerator in which every generated claim must trace to a source field or fail validation before render. Research time for the team dropped about 70%, with 100+ profiles filed and 64 offline tests passing.",
+          "Delivered a read-only MCP connector that lets staff query mHUB’s Supabase knowledge corpus in plain language from Claude Desktop, with founder demographics hidden from every view; mHUB used it to sign a $250K+ client in one day instead of weeks. Building a TypeScript/Node.js web app on the same corpus.",
+          "Built a two-stage contractor–client matching pipeline over 200+ records: deterministic SQL rules decide eligibility, then a model judges fit among at most 45 qualified candidates. Built the survey-to-database write path with email-keyed, newer-wins upserts.",
+          "Developing Vercel functions to replace the n8n contractor survey backend, with matching to follow, so 20 to 40 contractors can take the survey at once. The contractor-facing survey and the staff-only match app deploy separately, and changes reach main only through reviewed pull requests.",
+          "Ran a data-readiness audit across five business units (incubator, accelerator, HD Services, marketing, philanthropy) and designed the AI knowledge-corpus strategy; presented findings and a stakeholder value matrix to leadership.",
+          "Partnered with five departments (Hardtech Development Services, Ventures, Incubator, Accelerator, Philanthropy) on multiple projects. As owner of the Incubator’s scope of work, agreed on 8 deliverables (member company profiles, a stage-adaptive gap survey, mentor matching) with its Executive Director and the VP of Innovation, and handed off 5 excluded items as specs only."
         ]
       },
       {
-        "id": "w-ta",
-        "short": "Data & AI TA",
+        "id": "w-zebra",
+        "short": "Zebra internship",
         "group": "now",
-        "org": "Chicago Tech Circle",
+        "org": "Zebra Technologies",
         "place": "Chicago",
-        "when": "Aug 2025 – now",
+        "when": "Aug 2026 – now",
         "roles": [
           [
-            "Teaching Assistant, Data & AI",
-            "Aug 2025 – now"
+            "Software Engineering Intern",
+            "Aug 2026 – now"
           ]
         ],
         "bullets": [
-          "Taught 200+ students across majors to use production AI tools (n8n, Custom GPTs, Cursor, Claude Code) on business problems.",
-          "Wrote course practices for responsible AI use, bias mitigation, and prompt engineering.",
-          "Fall 2026, FIN 494 Financial Data and AI: own the module on data and AI tools in financial services, delivered the AI landscape lecture segment, and test-ran Project 1 end to end before release. Building the project’s WRDS (CRSP and Compustat) data pull in R."
+          "Building the scoring model for a composite cybersecurity risk score across five security signals, on synthetic datasets supplied by Zebra and shown in a real-time Power BI dashboard; each score traces back to its inputs.",
+          "Developing it as the industry capstone for the UIC B.S. degree with three UIC teammates over 15 weeks; scoring-model changes go to a separate GitHub branch for team review."
+        ]
+      },
+      {
+        "id": "w-fin494",
+        "short": "FIN 494 TA",
+        "group": "now",
+        "org": "University of Illinois Chicago",
+        "place": "Chicago",
+        "when": "Fall 2026",
+        "roles": [
+          [
+            "Teaching Assistant, FIN 494 Financial Data and AI",
+            "Fall 2026"
+          ]
+        ],
+        "bullets": [
+          "Own the module on data and AI tools in financial services, delivered the AI landscape lecture segment, and test-ran Project 1 end to end before release. Building the project’s WRDS (CRSP and Compustat) data pull in R."
         ]
       },
       {
@@ -388,14 +460,14 @@
       },
       {
         "id": "w-hal",
-        "short": "HAL Lab",
+        "short": "Apple research",
         "group": "past",
-        "org": "HAL Lab by Apple, UIC Innovation Center",
+        "org": "Apple",
         "place": "Chicago",
         "when": "Feb – Aug 2026",
         "roles": [
           [
-            "Research Assistant",
+            "Research Assistant, UIC Innovation",
             "Feb – Aug 2026"
           ]
         ],
@@ -405,25 +477,21 @@
         ]
       },
       {
-        "id": "w-ceo",
-        "short": "CEO at UIC",
-        "group": "community",
-        "org": "Collegiate Entrepreneurs’ Organization, UIC chapter",
+        "id": "w-ta",
+        "short": "Data + AI TA",
+        "group": "past",
+        "org": "UIC College of Business Administration",
         "place": "Chicago",
-        "when": "May 2024 – Aug 2026",
+        "when": "Aug 2025 – May 2026",
         "roles": [
           [
-            "President",
-            "Jan 2025 – Aug 2026"
-          ],
-          [
-            "Vice President",
-            "May 2024 – Jan 2025"
+            "Teaching Assistant, Data + AI (Google.org-funded pilot)",
+            "Aug 2025 – May 2026"
           ]
         ],
         "bullets": [
-          "Grew active membership 150% to 70 students across 20 majors.",
-          "Set up partnerships with startup founders that led to 5 member hires."
+          "Taught 250+ students across multiple majors to use production AI tools (n8n, Cursor, Claude Code) through hands-on instruction tied to business applications.",
+          "Codified practices for responsible AI deployment, bias mitigation, and prompt engineering."
         ]
       },
       {
@@ -458,6 +526,28 @@
         ],
         "bullets": [
           "Built Python and Excel valuation models (three-statement, DCF and comps, scenario and sensitivity analysis) on Financials sector equities; read 10-Ks and 10-Qs and tracked macro trends to source investment ideas."
+        ]
+      },
+      {
+        "id": "w-ceo",
+        "short": "CEO at UIC",
+        "group": "community",
+        "org": "Collegiate Entrepreneurs’ Organization, UIC chapter",
+        "place": "Chicago",
+        "when": "May 2024 – Aug 2026",
+        "roles": [
+          [
+            "President",
+            "Jan 2025 – Aug 2026"
+          ],
+          [
+            "Vice President",
+            "May 2024 – Jan 2025"
+          ]
+        ],
+        "bullets": [
+          "Grew active membership 600% to 70 students across 20 majors.",
+          "Set up partnerships with startup founders that led to 5 member hires."
         ]
       },
       {
@@ -496,7 +586,7 @@
           "body": "A claim without a source fails validation and does not render."
         }
       ],
-      "skills": "Python, SQL, R, Databases, Power BI and Tableau, Data Science, Applied AI, Econometrics, Financial Modeling",
+      "skills": "Python (pandas, NumPy, SciPy, scikit-learn, statsmodels, PyTorch), SQL, R, GenAI (Claude API, Claude Code, Gemini API, Salesforce Agentforce, OpenAI API, LiteLLM, Baseten), Prompt Engineering, Model Evaluation, Machine Learning, Causal Inference, Regression & Time Series, Databases (Supabase, AWS, Databricks, NoSQL, MongoDB), n8n, TypeScript, React, Git, CI/CD, GCP, Data Visualization, Financial Data Analysis, Excel",
       "groups": [
         {
           "id": "s-ai",
@@ -508,6 +598,13 @@
               "refs": [
                 "w-mhub",
                 "b-visa"
+              ]
+            },
+            {
+              "name": "MCP connector",
+              "what": "A read-only connector that lets mHUB staff query its knowledge corpus in plain language from Claude Desktop.",
+              "refs": [
+                "w-mhub"
               ]
             },
             {
@@ -529,13 +626,6 @@
               "what": "Workflow automation in the accelerator pipeline and the Data & AI course.",
               "refs": [
                 "w-mhub",
-                "w-ta"
-              ]
-            },
-            {
-              "name": "Custom GPTs",
-              "what": "Taught in the Data & AI course.",
-              "refs": [
                 "w-ta"
               ]
             },
@@ -567,6 +657,13 @@
               "what": "SQL decides eligibility; a model judges fit among at most 45 candidates.",
               "refs": [
                 "w-mhub"
+              ]
+            },
+            {
+              "name": "Voice agents on the Bolna API",
+              "what": "Jatayu’s customer-support system, with many agents running at once.",
+              "refs": [
+                "b-jatayu"
               ]
             }
           ]
@@ -622,7 +719,7 @@
               "name": "WRDS: CRSP and Compustat",
               "what": "The data pull in R for FIN 494’s first project.",
               "refs": [
-                "w-ta"
+                "w-fin494"
               ]
             },
             {
@@ -656,9 +753,16 @@
             },
             {
               "name": "Research records",
-              "what": "Every trading-research attempt kept in MongoDB Atlas.",
+              "what": "Checksum-verified market data and insert-only database roles for Strata’s research agent.",
               "refs": [
                 "b-strata"
+              ]
+            },
+            {
+              "name": "Machine learning",
+              "what": "Lasso and XGBoost with player-grouped cross-validation on Premier League data.",
+              "refs": [
+                "r-epl"
               ]
             }
           ]
@@ -669,10 +773,11 @@
           "items": [
             {
               "name": "Python",
-              "what": "pandas, NumPy, SciPy, scikit-learn, and statsmodels.",
+              "what": "pandas, NumPy, SciPy, scikit-learn, statsmodels, and PyTorch.",
               "refs": [
                 "w-mhub",
-                "r-ceo"
+                "r-ceo",
+                "r-epl"
               ]
             },
             {
@@ -687,12 +792,12 @@
               "what": "Causal inference and WRDS pulls.",
               "refs": [
                 "r-ppp",
-                "w-ta"
+                "w-fin494"
               ]
             },
             {
               "name": "MongoDB Atlas",
-              "what": "The research record behind Strata.",
+              "what": "Strata’s data layer: checksum-verified ingest and insert-only roles.",
               "refs": [
                 "b-strata"
               ]
@@ -706,9 +811,9 @@
             },
             {
               "name": "Power BI",
-              "what": "The real-time risk-scoring dashboard.",
+              "what": "The real-time cybersecurity risk dashboard.",
               "refs": [
-                "r-risk"
+                "w-zebra"
               ]
             },
             {
@@ -719,9 +824,26 @@
               ]
             },
             {
-              "name": "AWS",
-              "what": "Listed on my résumé.",
-              "refs": []
+              "name": "TypeScript and Node.js",
+              "what": "A web app on mHUB’s knowledge corpus.",
+              "refs": [
+                "w-mhub"
+              ]
+            },
+            {
+              "name": "Vercel functions",
+              "what": "Replacing the n8n contractor survey backend so 20 to 40 contractors can take the survey at once.",
+              "refs": [
+                "w-mhub"
+              ]
+            },
+            {
+              "name": "Git and reviewed pull requests",
+              "what": "Changes reach main only through review, and model changes go to branches for team review.",
+              "refs": [
+                "w-mhub",
+                "w-zebra"
+              ]
             }
           ]
         }
@@ -792,7 +914,7 @@
         "place": "San Francisco, SF Tech Week",
         "title": "MongoDB Harness Engineering & Model Wrangling hackathon",
         "photo": "images/events/mongodb-hackathon.jpg",
-        "note": "Built Strata, a trading-research agent on MongoDB Atlas.",
+        "note": "Built the MongoDB Atlas data layer for Strata, an AI trading-research agent.",
         "detail": ""
       }
     ],
@@ -827,7 +949,9 @@
       "Has he taught?",
       "What research has he done?",
       "What has he done in entrepreneurship?",
-      "Where did he study?"
+      "Where did he study?",
+      "What does he do at Zebra?",
+      "What is Jatayu?"
     ],
     "answers": [
       {
@@ -924,13 +1048,19 @@
         ],
         "sentences": [
           {
-            "t": "Strata is a trading-research agent that keeps a permanent record of every attempt in MongoDB Atlas.",
+            "t": "Strata is the MongoDB Atlas data layer for an AI trading-research agent.",
             "src": [
               "b-strata"
             ]
           },
           {
-            "t": "It was tested on real market data.",
+            "t": "A Python ingest script downloaded and checksum-verified 5,926 hourly Binance files for a point-in-time universe of 163 pairs.",
+            "src": [
+              "b-strata"
+            ]
+          },
+          {
+            "t": "Database roles let the agent only insert records and never read held-out data; 21/21 setup checks pass.",
             "src": [
               "b-strata"
             ]
@@ -976,6 +1106,74 @@
             "t": "He also wrote the handoff documentation and set up the team’s pull-request workflow.",
             "src": [
               "w-hal"
+            ]
+          }
+        ]
+      },
+      {
+        "q": "What does he do at Zebra?",
+        "keys": [
+          "zebra",
+          "cybersecurity",
+          "security",
+          "risk",
+          "capstone",
+          "powerbi",
+          "power",
+          "dashboard",
+          "scoring"
+        ],
+        "sentences": [
+          {
+            "t": "At Zebra Technologies he is building the scoring model for a composite cybersecurity risk score across five security signals, on synthetic datasets supplied by Zebra.",
+            "src": [
+              "w-zebra"
+            ]
+          },
+          {
+            "t": "The scores show in a real-time Power BI dashboard, and each one traces back to its inputs.",
+            "src": [
+              "w-zebra"
+            ]
+          },
+          {
+            "t": "It is the industry capstone for his UIC degree, built with three UIC teammates over 15 weeks.",
+            "src": [
+              "w-zebra"
+            ]
+          }
+        ]
+      },
+      {
+        "q": "What is Jatayu?",
+        "keys": [
+          "jatayu",
+          "voice",
+          "bolna",
+          "refund",
+          "refunds",
+          "callback",
+          "callbacks",
+          "tickets",
+          "ticket"
+        ],
+        "sentences": [
+          {
+            "t": "Jatayu is a voice AI customer-support system on the Bolna API where many agents run at once.",
+            "src": [
+              "b-jatayu"
+            ]
+          },
+          {
+            "t": "Each agent answers from the company’s own knowledge corpus and, when a caller needs more help, opens a ticket, takes a callback time, and schedules a call with a human agent.",
+            "src": [
+              "b-jatayu"
+            ]
+          },
+          {
+            "t": "It started as his Bolna Buildathon project and is now aimed at financial refunds and disputes.",
+            "src": [
+              "b-jatayu"
             ]
           }
         ]
@@ -1192,7 +1390,9 @@
           "agents",
           "automation",
           "rag",
-          "retrieval"
+          "retrieval",
+          "mcp",
+          "connector"
         ],
         "sentences": [
           {
@@ -1203,16 +1403,29 @@
             ]
           },
           {
+            "t": "He built a read-only MCP connector that lets mHUB staff query its knowledge corpus in plain language from Claude Desktop.",
+            "src": [
+              "w-mhub",
+              "s-ai"
+            ]
+          },
+          {
             "t": "He used the Gemini API for a job-matching pipeline with adversarial guardrails, evaluation checks, and human-in-the-loop approval gates.",
             "src": [
               "w-ctc"
             ]
           },
           {
-            "t": "He automates workflows with n8n and teaches n8n, Custom GPTs, Cursor, and Claude Code in the Data & AI course.",
+            "t": "He automates workflows with n8n and taught n8n, Cursor, and Claude Code in the Data + AI course.",
             "src": [
               "w-mhub",
               "w-ta"
+            ]
+          },
+          {
+            "t": "Jatayu runs many voice agents at once on the Bolna API.",
+            "src": [
+              "b-jatayu"
             ]
           },
           {
@@ -1246,27 +1459,35 @@
         ],
         "sentences": [
           {
-            "t": "Code: Python (pandas, NumPy, SciPy, scikit-learn, statsmodels), SQL on Postgres through Supabase, R, and Swift.",
+            "t": "Code: Python (pandas, NumPy, SciPy, scikit-learn, statsmodels, PyTorch), SQL, R, and TypeScript.",
             "src": [
               "s-data"
             ]
           },
           {
-            "t": "AI: the Claude API, Gemini API, n8n, Claude Code, and Cursor.",
+            "t": "AI: the Claude API, Claude Code, Gemini API, OpenAI API, LiteLLM, Baseten, Salesforce Agentforce, and n8n.",
             "src": [
-              "s-ai"
+              "s-ai",
+              "s-data"
             ]
           },
           {
-            "t": "Finance data and methods: WRDS (CRSP, Compustat), econometrics, regression discontinuity, and valuation models.",
+            "t": "Data: Supabase, MongoDB Atlas, Databricks, AWS, GCP, and Power BI.",
             "src": [
+              "s-data"
+            ]
+          },
+          {
+            "t": "Engineering: Git with reviewed pull requests, CI/CD, React, and Vercel functions.",
+            "src": [
+              "s-data"
+            ]
+          },
+          {
+            "t": "Methods: regression and time series, causal inference, machine learning, and model evaluation.",
+            "src": [
+              "s-data",
               "s-quant"
-            ]
-          },
-          {
-            "t": "Data platforms: MongoDB Atlas, Databricks, and Power BI.",
-            "src": [
-              "s-data"
             ]
           }
         ]
@@ -1295,19 +1516,25 @@
             ]
           },
           {
+            "t": "At mHUB he built a read-only MCP connector that lets staff query the company’s knowledge corpus in plain language from Claude Desktop; mHUB used it to sign a $250K+ client in one day instead of weeks.",
+            "src": [
+              "w-mhub"
+            ]
+          },
+          {
+            "t": "He also built a profile pipeline for mHUB’s 2027 Energy Tech Accelerator in which any claim without a source field fails validation; 100+ profiles were filed, and research time dropped about 70%.",
+            "src": [
+              "w-mhub"
+            ]
+          },
+          {
             "t": "Agent Visa is a protocol that proves what an agent is allowed to do, using ECDSA P-256 signatures and hash-chained receipts.",
             "src": [
               "b-visa"
             ]
           },
           {
-            "t": "At mHUB he built a profile pipeline for the 2027 Energy Tech Accelerator in which any claim without a source field fails validation; 70+ profiles were filed, and research time for the accelerator team dropped about 70%.",
-            "src": [
-              "w-mhub"
-            ]
-          },
-          {
-            "t": "Strata is a trading-research agent that keeps a permanent record of every attempt in MongoDB Atlas.",
+            "t": "Strata is the MongoDB Atlas data layer for an AI trading-research agent, with checksum-verified Binance data and insert-only database roles.",
             "src": [
               "b-strata"
             ]
@@ -1337,19 +1564,25 @@
         ],
         "sentences": [
           {
-            "t": "He is the AI Product and Data Systems Intern at mHUB, Chicago’s hardtech incubator, after starting there in June 2026 as the AI Agent and Platform Development Intern.",
+            "t": "He is the AI Product and Data Systems Engineer at mHUB, Chicago’s hardtech incubator, since June 2026.",
             "src": [
               "w-mhub"
             ]
           },
           {
-            "t": "He is a teaching assistant for Data & AI at Chicago Tech Circle, which this fall includes FIN 494 Financial Data and AI.",
+            "t": "He is a Software Engineering Intern at Zebra Technologies, building the scoring model for a composite cybersecurity risk score as his UIC industry capstone.",
             "src": [
-              "w-ta"
+              "w-zebra"
             ]
           },
           {
-            "t": "He is also a Campus Partner for Perplexity at UIC.",
+            "t": "This fall he is also a teaching assistant for FIN 494 Financial Data and AI at UIC.",
+            "src": [
+              "w-fin494"
+            ]
+          },
+          {
+            "t": "He is a Campus Partner for Perplexity at UIC.",
             "src": [
               "w-perplexity"
             ]
@@ -1406,9 +1639,15 @@
             ]
           },
           {
+            "t": "For Strata he built a point-in-time market data layer from 5,926 checksum-verified hourly Binance files.",
+            "src": [
+              "b-strata"
+            ]
+          },
+          {
             "t": "For FIN 494 he is building the WRDS (CRSP and Compustat) data pull in R.",
             "src": [
-              "w-ta"
+              "w-fin494"
             ]
           }
         ]
@@ -1426,12 +1665,17 @@
           "study",
           "studies",
           "econometric",
-          "cybersecurity",
-          "security",
-          "risk",
           "ppp",
           "pay",
-          "compensation"
+          "compensation",
+          "soccer",
+          "football",
+          "premier",
+          "league",
+          "epl",
+          "xgboost",
+          "lasso",
+          "mispricing"
         ],
         "sentences": [
           {
@@ -1453,9 +1697,9 @@
             ]
           },
           {
-            "t": "He is building a composite cybersecurity risk score across five signals for a company under NDA, traced back to its inputs.",
+            "t": "He trained Lasso and XGBoost models on five seasons of Premier League wage and match data; player-grouped cross-validation chose Lasso to rank 170 players by mispricing.",
             "src": [
-              "r-risk"
+              "r-epl"
             ]
           },
           {
@@ -1494,7 +1738,7 @@
             ]
           },
           {
-            "t": "Strata: built at MongoDB’s hackathon during SF Tech Week.",
+            "t": "Strata: the data layer for an AI trading-research agent, built at MongoDB’s hackathon during SF Tech Week.",
             "src": [
               "b-strata",
               "e-mongo"
@@ -1504,6 +1748,12 @@
             "t": "He also competed at TechEquity AI’s Company Brain Hackathon in Menlo Park.",
             "src": [
               "e-snowflake"
+            ]
+          },
+          {
+            "t": "Jatayu, a voice AI customer-support system, is his Bolna Buildathon project.",
+            "src": [
+              "b-jatayu"
             ]
           }
         ]
@@ -1532,15 +1782,15 @@
         ],
         "sentences": [
           {
-            "t": "He is a teaching assistant for Data & AI at Chicago Tech Circle, where he has taught 200+ students to use n8n, Custom GPTs, Cursor, and Claude Code.",
+            "t": "From August 2025 to May 2026 he was a teaching assistant for a Google.org-funded Data + AI course at UIC, teaching 250+ students to use n8n, Cursor, and Claude Code.",
             "src": [
               "w-ta"
             ]
           },
           {
-            "t": "This fall that includes FIN 494 Financial Data and AI, where he owns the module on data and AI tools in financial services.",
+            "t": "This fall he is a TA for FIN 494 Financial Data and AI, where he owns the module on data and AI tools in financial services.",
             "src": [
-              "w-ta"
+              "w-fin494"
             ]
           },
           {
@@ -1655,7 +1905,7 @@
             ]
           },
           {
-            "t": "Membership grew 150% to 70 students across 20 majors, and partnerships with startup founders led to 5 member hires.",
+            "t": "Membership grew 600% to 70 students across 20 majors, and partnerships with startup founders led to 5 member hires.",
             "src": [
               "w-ceo"
             ]
@@ -1705,7 +1955,7 @@
             ]
           },
           {
-            "t": "Membership grew 150% to 70 students across 20 majors, and partnerships with startup founders led to 5 member hires.",
+            "t": "Membership grew 600% to 70 students across 20 majors, and partnerships with startup founders led to 5 member hires.",
             "src": [
               "w-ceo"
             ]
@@ -1783,9 +2033,10 @@
             ]
           },
           {
-            "t": "He works at mHUB on AI and data systems, and builds trust infrastructure for agentic commerce on his own time: Mandate Guard and Agent Visa.",
+            "t": "He works at mHUB on AI and data systems, builds a cybersecurity risk score at Zebra Technologies, and builds trust infrastructure for agentic commerce on his own time: Mandate Guard and Agent Visa.",
             "src": [
               "w-mhub",
+              "w-zebra",
               "b-mandate",
               "b-visa"
             ]
